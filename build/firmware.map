@@ -1,0 +1,1242 @@
+Archive member included to satisfy reference by file (symbol)
+
+c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+                              build/kernel/FreeRTOS-Kernel/tasks.o (memset)
+c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+                              build/kernel/FreeRTOS-Kernel/queue.o (memcpy)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 build/startup/boot.o
+ .data          0x00000000        0x0 build/startup/boot.o
+ .bss           0x00000000        0x0 build/startup/boot.o
+ .group         0x00000000        0xc build/startup/vector_table.o
+ .group         0x00000000        0xc build/startup/vector_table.o
+ .group         0x00000000        0xc build/startup/vector_table.o
+ .group         0x00000000        0xc build/startup/vector_table.o
+ .group         0x00000000        0xc build/startup/vector_table.o
+ .group         0x00000000        0xc build/startup/vector_table.o
+ .group         0x00000000        0xc build/startup/vector_table.o
+ .text          0x00000000        0x0 build/startup/vector_table.o
+ .data          0x00000000        0x0 build/startup/vector_table.o
+ .bss           0x00000000        0x0 build/startup/vector_table.o
+ .text.Default_Handler
+                0x00000000        0x8 build/startup/vector_table.o
+ .comment       0x00000000       0x46 build/startup/vector_table.o
+ .group         0x00000000        0xc build/startup/system_init.o
+ .group         0x00000000        0xc build/startup/system_init.o
+ .group         0x00000000        0xc build/startup/system_init.o
+ .group         0x00000000        0xc build/startup/system_init.o
+ .group         0x00000000        0xc build/startup/system_init.o
+ .group         0x00000000        0xc build/startup/system_init.o
+ .group         0x00000000        0xc build/startup/system_init.o
+ .group         0x00000000        0xc build/startup/system_init.o
+ .text          0x00000000        0x0 build/startup/system_init.o
+ .data          0x00000000        0x0 build/startup/system_init.o
+ .bss           0x00000000        0x0 build/startup/system_init.o
+ .debug_macro   0x00000000      0xa9c build/startup/system_init.o
+ .debug_macro   0x00000000       0x22 build/startup/system_init.o
+ .debug_macro   0x00000000       0x56 build/startup/system_init.o
+ .debug_macro   0x00000000       0x51 build/startup/system_init.o
+ .debug_macro   0x00000000      0x103 build/startup/system_init.o
+ .debug_macro   0x00000000       0x6a build/startup/system_init.o
+ .debug_macro   0x00000000      0x1df build/startup/system_init.o
+ .comment       0x00000000       0x46 build/startup/system_init.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/tasks.o
+ .text          0x00000000        0x0 build/kernel/FreeRTOS-Kernel/tasks.o
+ .data          0x00000000        0x0 build/kernel/FreeRTOS-Kernel/tasks.o
+ .bss           0x00000000        0x0 build/kernel/FreeRTOS-Kernel/tasks.o
+ .text.vTaskDelete
+                0x00000000       0xfc build/kernel/FreeRTOS-Kernel/tasks.o
+ .text.xTaskGetCurrentTaskHandle
+                0x00000000       0x14 build/kernel/FreeRTOS-Kernel/tasks.o
+ .text.vTaskSuspend
+                0x00000000       0xc4 build/kernel/FreeRTOS-Kernel/tasks.o
+ .text.vTaskResume
+                0x00000000       0xac build/kernel/FreeRTOS-Kernel/tasks.o
+ .text.vTaskPrioritySet
+                0x00000000      0x130 build/kernel/FreeRTOS-Kernel/tasks.o
+ .text.uxTaskPriorityGet
+                0x00000000       0x34 build/kernel/FreeRTOS-Kernel/tasks.o
+ .text.vTaskEndScheduler
+                0x00000000       0x18 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00000000      0xa9c build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00000000       0x22 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00000000      0x103 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00000000       0x6a build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00000000      0x1df build/kernel/FreeRTOS-Kernel/tasks.o
+ .comment       0x00000000       0x46 build/kernel/FreeRTOS-Kernel/tasks.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/list.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/list.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/list.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/list.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/list.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/list.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/list.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/list.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/list.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/list.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/list.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/list.o
+ .text          0x00000000        0x0 build/kernel/FreeRTOS-Kernel/list.o
+ .data          0x00000000        0x0 build/kernel/FreeRTOS-Kernel/list.o
+ .bss           0x00000000        0x0 build/kernel/FreeRTOS-Kernel/list.o
+ .debug_macro   0x00000000      0xa9c build/kernel/FreeRTOS-Kernel/list.o
+ .debug_macro   0x00000000      0x189 build/kernel/FreeRTOS-Kernel/list.o
+ .debug_macro   0x00000000       0x22 build/kernel/FreeRTOS-Kernel/list.o
+ .debug_macro   0x00000000       0x56 build/kernel/FreeRTOS-Kernel/list.o
+ .debug_macro   0x00000000       0x51 build/kernel/FreeRTOS-Kernel/list.o
+ .debug_macro   0x00000000      0x103 build/kernel/FreeRTOS-Kernel/list.o
+ .debug_macro   0x00000000       0x6a build/kernel/FreeRTOS-Kernel/list.o
+ .debug_macro   0x00000000      0x1df build/kernel/FreeRTOS-Kernel/list.o
+ .debug_macro   0x00000000      0x144 build/kernel/FreeRTOS-Kernel/list.o
+ .debug_macro   0x00000000       0xac build/kernel/FreeRTOS-Kernel/list.o
+ .debug_macro   0x00000000       0x46 build/kernel/FreeRTOS-Kernel/list.o
+ .debug_macro   0x00000000       0x4b build/kernel/FreeRTOS-Kernel/list.o
+ .comment       0x00000000       0x46 build/kernel/FreeRTOS-Kernel/list.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/queue.o
+ .text          0x00000000        0x0 build/kernel/FreeRTOS-Kernel/queue.o
+ .data          0x00000000        0x0 build/kernel/FreeRTOS-Kernel/queue.o
+ .bss           0x00000000        0x0 build/kernel/FreeRTOS-Kernel/queue.o
+ .text.xQueueCreate
+                0x00000000       0x9e build/kernel/FreeRTOS-Kernel/queue.o
+ .text.vQueueDelete
+                0x00000000       0x16 build/kernel/FreeRTOS-Kernel/queue.o
+ .text.prvCopyDataToQueue
+                0x00000000       0x52 build/kernel/FreeRTOS-Kernel/queue.o
+ .text.prvCopyDataFromQueue
+                0x00000000       0x4c build/kernel/FreeRTOS-Kernel/queue.o
+ .text.xQueueSend
+                0x00000000       0x48 build/kernel/FreeRTOS-Kernel/queue.o
+ .text.xQueueReceive
+                0x00000000       0x44 build/kernel/FreeRTOS-Kernel/queue.o
+ .text.xQueueSendFromISR
+                0x00000000       0x5a build/kernel/FreeRTOS-Kernel/queue.o
+ .text.xQueueReceiveFromISR
+                0x00000000       0x56 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_info    0x00000000      0x5cf build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_abbrev  0x00000000      0x193 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_aranges
+                0x00000000       0x58 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_rnglists
+                0x00000000       0x3e build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000      0x16c build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000      0xa9c build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x22 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x75 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x24 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x5c build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x3c build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x34 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000      0x189 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x16 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x43 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x57 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x34 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x10 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x58 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000      0x1de build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000      0x369 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x10 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x35 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000      0x103 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x6a build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000      0x1df build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000      0x144 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0xac build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x46 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x4b build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x33 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_macro   0x00000000       0x40 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_line    0x00000000      0x45d build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_str     0x00000000     0x82b0 build/kernel/FreeRTOS-Kernel/queue.o
+ .comment       0x00000000       0x46 build/kernel/FreeRTOS-Kernel/queue.o
+ .debug_frame   0x00000000      0x130 build/kernel/FreeRTOS-Kernel/queue.o
+ .ARM.attributes
+                0x00000000       0x2d build/kernel/FreeRTOS-Kernel/queue.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .text          0x00000000        0x0 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .data          0x00000000        0x0 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .bss           0x00000000        0x0 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .rodata.xHeapStructSize
+                0x00000000        0x4 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .rodata.xAlignmentMask
+                0x00000000        0x4 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .text.vPortInitialiseBlocks
+                0x00000000        0xc build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000      0xa9c build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x22 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x75 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x24 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x5c build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x3c build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x34 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000      0x189 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x16 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x43 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x57 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x34 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x10 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x58 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000      0x1de build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000      0x369 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x10 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x35 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000      0x103 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x6a build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000      0x1df build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000      0x144 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0xac build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x46 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x4b build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x00000000       0x33 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .comment       0x00000000       0x46 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .group         0x00000000        0xc build/kernel/portable/GCC/ARM_CM3/port.o
+ .group         0x00000000        0xc build/kernel/portable/GCC/ARM_CM3/port.o
+ .group         0x00000000        0xc build/kernel/portable/GCC/ARM_CM3/port.o
+ .group         0x00000000        0xc build/kernel/portable/GCC/ARM_CM3/port.o
+ .group         0x00000000        0xc build/kernel/portable/GCC/ARM_CM3/port.o
+ .group         0x00000000        0xc build/kernel/portable/GCC/ARM_CM3/port.o
+ .group         0x00000000        0xc build/kernel/portable/GCC/ARM_CM3/port.o
+ .group         0x00000000        0xc build/kernel/portable/GCC/ARM_CM3/port.o
+ .group         0x00000000        0xc build/kernel/portable/GCC/ARM_CM3/port.o
+ .group         0x00000000        0xc build/kernel/portable/GCC/ARM_CM3/port.o
+ .group         0x00000000        0xc build/kernel/portable/GCC/ARM_CM3/port.o
+ .group         0x00000000        0xc build/kernel/portable/GCC/ARM_CM3/port.o
+ .group         0x00000000        0xc build/kernel/portable/GCC/ARM_CM3/port.o
+ .group         0x00000000        0xc build/kernel/portable/GCC/ARM_CM3/port.o
+ .text          0x00000000        0x0 build/kernel/portable/GCC/ARM_CM3/port.o
+ .data          0x00000000        0x0 build/kernel/portable/GCC/ARM_CM3/port.o
+ .bss           0x00000000        0x0 build/kernel/portable/GCC/ARM_CM3/port.o
+ .text.vPortYield
+                0x00000000       0x20 build/kernel/portable/GCC/ARM_CM3/port.o
+ .text.vPortEndScheduler
+                0x00000000        0xa build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_macro   0x00000000      0xa9c build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_macro   0x00000000      0x189 build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_macro   0x00000000       0x22 build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_macro   0x00000000       0x56 build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_macro   0x00000000       0x51 build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_macro   0x00000000      0x103 build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_macro   0x00000000       0x6a build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_macro   0x00000000      0x1df build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_macro   0x00000000      0x144 build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_macro   0x00000000       0xac build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_macro   0x00000000       0x46 build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_macro   0x00000000       0x4b build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_macro   0x00000000       0x33 build/kernel/portable/GCC/ARM_CM3/port.o
+ .comment       0x00000000       0x46 build/kernel/portable/GCC/ARM_CM3/port.o
+ .text          0x00000000        0x0 build/kernel/portable/GCC/ARM_CM3/portASM.o
+ .data          0x00000000        0x0 build/kernel/portable/GCC/ARM_CM3/portASM.o
+ .bss           0x00000000        0x0 build/kernel/portable/GCC/ARM_CM3/portASM.o
+ .group         0x00000000        0xc build/drivers/systick.o
+ .group         0x00000000        0xc build/drivers/systick.o
+ .group         0x00000000        0xc build/drivers/systick.o
+ .group         0x00000000        0xc build/drivers/systick.o
+ .group         0x00000000        0xc build/drivers/systick.o
+ .group         0x00000000        0xc build/drivers/systick.o
+ .group         0x00000000        0xc build/drivers/systick.o
+ .group         0x00000000        0xc build/drivers/systick.o
+ .group         0x00000000        0xc build/drivers/systick.o
+ .group         0x00000000        0xc build/drivers/systick.o
+ .group         0x00000000        0xc build/drivers/systick.o
+ .group         0x00000000        0xc build/drivers/systick.o
+ .group         0x00000000        0xc build/drivers/systick.o
+ .group         0x00000000        0xc build/drivers/systick.o
+ .text          0x00000000        0x0 build/drivers/systick.o
+ .data          0x00000000        0x0 build/drivers/systick.o
+ .bss           0x00000000        0x0 build/drivers/systick.o
+ .bss.ulSysTickOverflowCount
+                0x00000000        0x4 build/drivers/systick.o
+ .text.systick_init
+                0x00000000       0x3c build/drivers/systick.o
+ .text.systick_get_count
+                0x00000000       0x14 build/drivers/systick.o
+ .text.systick_get_reload
+                0x00000000       0x14 build/drivers/systick.o
+ .debug_macro   0x00000000      0xa9c build/drivers/systick.o
+ .debug_macro   0x00000000      0x189 build/drivers/systick.o
+ .debug_macro   0x00000000       0x22 build/drivers/systick.o
+ .debug_macro   0x00000000       0x56 build/drivers/systick.o
+ .debug_macro   0x00000000       0x51 build/drivers/systick.o
+ .debug_macro   0x00000000      0x103 build/drivers/systick.o
+ .debug_macro   0x00000000       0x6a build/drivers/systick.o
+ .debug_macro   0x00000000      0x1df build/drivers/systick.o
+ .debug_macro   0x00000000      0x144 build/drivers/systick.o
+ .debug_macro   0x00000000       0xac build/drivers/systick.o
+ .debug_macro   0x00000000       0x46 build/drivers/systick.o
+ .debug_macro   0x00000000       0x4b build/drivers/systick.o
+ .debug_macro   0x00000000       0x33 build/drivers/systick.o
+ .debug_macro   0x00000000      0x289 build/drivers/systick.o
+ .comment       0x00000000       0x46 build/drivers/systick.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/uart.o
+ .text          0x00000000        0x0 build/drivers/uart.o
+ .data          0x00000000        0x0 build/drivers/uart.o
+ .bss           0x00000000        0x0 build/drivers/uart.o
+ .text.uart_log_task_switch
+                0x00000000       0x28 build/drivers/uart.o
+ .text._write   0x00000000       0x38 build/drivers/uart.o
+ .debug_macro   0x00000000      0xa9c build/drivers/uart.o
+ .debug_macro   0x00000000       0x22 build/drivers/uart.o
+ .debug_macro   0x00000000       0x75 build/drivers/uart.o
+ .debug_macro   0x00000000       0x24 build/drivers/uart.o
+ .debug_macro   0x00000000       0x5c build/drivers/uart.o
+ .debug_macro   0x00000000       0x3c build/drivers/uart.o
+ .debug_macro   0x00000000       0x34 build/drivers/uart.o
+ .debug_macro   0x00000000      0x189 build/drivers/uart.o
+ .debug_macro   0x00000000       0x16 build/drivers/uart.o
+ .debug_macro   0x00000000       0x43 build/drivers/uart.o
+ .debug_macro   0x00000000       0x57 build/drivers/uart.o
+ .debug_macro   0x00000000       0x34 build/drivers/uart.o
+ .debug_macro   0x00000000       0x10 build/drivers/uart.o
+ .debug_macro   0x00000000       0x58 build/drivers/uart.o
+ .debug_macro   0x00000000      0x1de build/drivers/uart.o
+ .debug_macro   0x00000000      0x369 build/drivers/uart.o
+ .debug_macro   0x00000000       0x10 build/drivers/uart.o
+ .debug_macro   0x00000000       0x35 build/drivers/uart.o
+ .debug_macro   0x00000000      0x103 build/drivers/uart.o
+ .debug_macro   0x00000000       0x6a build/drivers/uart.o
+ .debug_macro   0x00000000      0x1df build/drivers/uart.o
+ .debug_macro   0x00000000      0x283 build/drivers/uart.o
+ .debug_macro   0x00000000      0x144 build/drivers/uart.o
+ .debug_macro   0x00000000       0xac build/drivers/uart.o
+ .debug_macro   0x00000000       0x46 build/drivers/uart.o
+ .debug_macro   0x00000000       0x4b build/drivers/uart.o
+ .debug_macro   0x00000000       0x33 build/drivers/uart.o
+ .comment       0x00000000       0x46 build/drivers/uart.o
+ .group         0x00000000        0xc build/drivers/interrupt.o
+ .group         0x00000000        0xc build/drivers/interrupt.o
+ .group         0x00000000        0xc build/drivers/interrupt.o
+ .group         0x00000000        0xc build/drivers/interrupt.o
+ .group         0x00000000        0xc build/drivers/interrupt.o
+ .group         0x00000000        0xc build/drivers/interrupt.o
+ .group         0x00000000        0xc build/drivers/interrupt.o
+ .group         0x00000000        0xc build/drivers/interrupt.o
+ .group         0x00000000        0xc build/drivers/interrupt.o
+ .group         0x00000000        0xc build/drivers/interrupt.o
+ .group         0x00000000        0xc build/drivers/interrupt.o
+ .group         0x00000000        0xc build/drivers/interrupt.o
+ .group         0x00000000        0xc build/drivers/interrupt.o
+ .group         0x00000000        0xc build/drivers/interrupt.o
+ .text          0x00000000        0x0 build/drivers/interrupt.o
+ .data          0x00000000        0x0 build/drivers/interrupt.o
+ .bss           0x00000000        0x0 build/drivers/interrupt.o
+ .text.nvic_enable_irq
+                0x00000000       0x2c build/drivers/interrupt.o
+ .text.nvic_disable_irq
+                0x00000000       0x30 build/drivers/interrupt.o
+ .text.nvic_set_priority
+                0x00000000       0x30 build/drivers/interrupt.o
+ .text.nvic_set_pending
+                0x00000000       0x30 build/drivers/interrupt.o
+ .text.nvic_clear_pending
+                0x00000000       0x30 build/drivers/interrupt.o
+ .debug_macro   0x00000000      0xa9c build/drivers/interrupt.o
+ .debug_macro   0x00000000       0x22 build/drivers/interrupt.o
+ .debug_macro   0x00000000       0x56 build/drivers/interrupt.o
+ .debug_macro   0x00000000       0x51 build/drivers/interrupt.o
+ .debug_macro   0x00000000      0x103 build/drivers/interrupt.o
+ .debug_macro   0x00000000       0x6a build/drivers/interrupt.o
+ .debug_macro   0x00000000      0x1df build/drivers/interrupt.o
+ .debug_macro   0x00000000      0x283 build/drivers/interrupt.o
+ .debug_macro   0x00000000      0x189 build/drivers/interrupt.o
+ .debug_macro   0x00000000      0x144 build/drivers/interrupt.o
+ .debug_macro   0x00000000       0xac build/drivers/interrupt.o
+ .debug_macro   0x00000000       0x46 build/drivers/interrupt.o
+ .debug_macro   0x00000000       0x4b build/drivers/interrupt.o
+ .debug_macro   0x00000000       0x33 build/drivers/interrupt.o
+ .comment       0x00000000       0x46 build/drivers/interrupt.o
+ .group         0x00000000        0xc build/app/main.o
+ .group         0x00000000        0xc build/app/main.o
+ .group         0x00000000        0xc build/app/main.o
+ .group         0x00000000        0xc build/app/main.o
+ .group         0x00000000        0xc build/app/main.o
+ .group         0x00000000        0xc build/app/main.o
+ .group         0x00000000        0xc build/app/main.o
+ .group         0x00000000        0xc build/app/main.o
+ .group         0x00000000        0xc build/app/main.o
+ .group         0x00000000        0xc build/app/main.o
+ .group         0x00000000        0xc build/app/main.o
+ .group         0x00000000        0xc build/app/main.o
+ .group         0x00000000        0xc build/app/main.o
+ .group         0x00000000        0xc build/app/main.o
+ .text          0x00000000        0x0 build/app/main.o
+ .data          0x00000000        0x0 build/app/main.o
+ .bss           0x00000000        0x0 build/app/main.o
+ .text.assert_failed
+                0x00000000       0x20 build/app/main.o
+ .debug_macro   0x00000000      0xa9c build/app/main.o
+ .debug_macro   0x00000000      0x189 build/app/main.o
+ .debug_macro   0x00000000       0x22 build/app/main.o
+ .debug_macro   0x00000000       0x56 build/app/main.o
+ .debug_macro   0x00000000       0x51 build/app/main.o
+ .debug_macro   0x00000000      0x103 build/app/main.o
+ .debug_macro   0x00000000       0x6a build/app/main.o
+ .debug_macro   0x00000000      0x1df build/app/main.o
+ .debug_macro   0x00000000      0x144 build/app/main.o
+ .debug_macro   0x00000000       0xac build/app/main.o
+ .debug_macro   0x00000000       0x46 build/app/main.o
+ .debug_macro   0x00000000       0x4b build/app/main.o
+ .debug_macro   0x00000000       0x33 build/app/main.o
+ .debug_macro   0x00000000      0x289 build/app/main.o
+ .comment       0x00000000       0x46 build/app/main.o
+ .group         0x00000000        0xc build/app/tasks.o
+ .group         0x00000000        0xc build/app/tasks.o
+ .group         0x00000000        0xc build/app/tasks.o
+ .group         0x00000000        0xc build/app/tasks.o
+ .group         0x00000000        0xc build/app/tasks.o
+ .group         0x00000000        0xc build/app/tasks.o
+ .group         0x00000000        0xc build/app/tasks.o
+ .group         0x00000000        0xc build/app/tasks.o
+ .group         0x00000000        0xc build/app/tasks.o
+ .group         0x00000000        0xc build/app/tasks.o
+ .group         0x00000000        0xc build/app/tasks.o
+ .group         0x00000000        0xc build/app/tasks.o
+ .group         0x00000000        0xc build/app/tasks.o
+ .text          0x00000000        0x0 build/app/tasks.o
+ .data          0x00000000        0x0 build/app/tasks.o
+ .bss           0x00000000        0x0 build/app/tasks.o
+ .debug_macro   0x00000000      0xa9c build/app/tasks.o
+ .debug_macro   0x00000000      0x189 build/app/tasks.o
+ .debug_macro   0x00000000       0x22 build/app/tasks.o
+ .debug_macro   0x00000000       0x56 build/app/tasks.o
+ .debug_macro   0x00000000       0x51 build/app/tasks.o
+ .debug_macro   0x00000000      0x103 build/app/tasks.o
+ .debug_macro   0x00000000       0x6a build/app/tasks.o
+ .debug_macro   0x00000000      0x1df build/app/tasks.o
+ .debug_macro   0x00000000      0x144 build/app/tasks.o
+ .debug_macro   0x00000000       0xac build/app/tasks.o
+ .debug_macro   0x00000000       0x46 build/app/tasks.o
+ .debug_macro   0x00000000       0x4b build/app/tasks.o
+ .debug_macro   0x00000000       0x33 build/app/tasks.o
+ .comment       0x00000000       0x46 build/app/tasks.o
+ .group         0x00000000        0xc build/app/demo_tasks.o
+ .group         0x00000000        0xc build/app/demo_tasks.o
+ .group         0x00000000        0xc build/app/demo_tasks.o
+ .group         0x00000000        0xc build/app/demo_tasks.o
+ .group         0x00000000        0xc build/app/demo_tasks.o
+ .group         0x00000000        0xc build/app/demo_tasks.o
+ .group         0x00000000        0xc build/app/demo_tasks.o
+ .group         0x00000000        0xc build/app/demo_tasks.o
+ .group         0x00000000        0xc build/app/demo_tasks.o
+ .group         0x00000000        0xc build/app/demo_tasks.o
+ .group         0x00000000        0xc build/app/demo_tasks.o
+ .group         0x00000000        0xc build/app/demo_tasks.o
+ .group         0x00000000        0xc build/app/demo_tasks.o
+ .group         0x00000000        0xc build/app/demo_tasks.o
+ .text          0x00000000        0x0 build/app/demo_tasks.o
+ .data          0x00000000        0x0 build/app/demo_tasks.o
+ .bss           0x00000000        0x0 build/app/demo_tasks.o
+ .debug_macro   0x00000000      0xa9c build/app/demo_tasks.o
+ .debug_macro   0x00000000      0x189 build/app/demo_tasks.o
+ .debug_macro   0x00000000       0x22 build/app/demo_tasks.o
+ .debug_macro   0x00000000       0x56 build/app/demo_tasks.o
+ .debug_macro   0x00000000       0x51 build/app/demo_tasks.o
+ .debug_macro   0x00000000      0x103 build/app/demo_tasks.o
+ .debug_macro   0x00000000       0x6a build/app/demo_tasks.o
+ .debug_macro   0x00000000      0x1df build/app/demo_tasks.o
+ .debug_macro   0x00000000      0x144 build/app/demo_tasks.o
+ .debug_macro   0x00000000       0xac build/app/demo_tasks.o
+ .debug_macro   0x00000000       0x46 build/app/demo_tasks.o
+ .debug_macro   0x00000000       0x4b build/app/demo_tasks.o
+ .debug_macro   0x00000000       0x33 build/app/demo_tasks.o
+ .debug_macro   0x00000000      0x289 build/app/demo_tasks.o
+ .comment       0x00000000       0x46 build/app/demo_tasks.o
+ .text          0x00000000        0x0 c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .data          0x00000000        0x0 c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .text          0x00000000        0x0 c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+ .data          0x00000000        0x0 c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+ .bss           0x00000000        0x0 c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+ .text.memcpy   0x00000000       0x1c c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+ .debug_frame   0x00000000       0x28 c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+ .ARM.attributes
+                0x00000000       0x2d c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00010000         xr
+SRAM             0x20000000         0x00005000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD build/startup/boot.o
+LOAD build/startup/vector_table.o
+LOAD build/startup/system_init.o
+LOAD build/kernel/FreeRTOS-Kernel/tasks.o
+LOAD build/kernel/FreeRTOS-Kernel/list.o
+LOAD build/kernel/FreeRTOS-Kernel/queue.o
+LOAD build/kernel/FreeRTOS-Kernel/heap_4.o
+LOAD build/kernel/portable/GCC/ARM_CM3/port.o
+LOAD build/kernel/portable/GCC/ARM_CM3/portASM.o
+LOAD build/drivers/systick.o
+LOAD build/drivers/uart.o
+LOAD build/drivers/interrupt.o
+LOAD build/app/main.o
+LOAD build/app/tasks.o
+LOAD build/app/demo_tasks.o
+START GROUP
+LOAD c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libgcc.a
+LOAD c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libc_nano.a
+END GROUP
+START GROUP
+LOAD c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libgcc.a
+LOAD c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libc_nano.a
+LOAD c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libnosys.a
+END GROUP
+START GROUP
+LOAD c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libgcc.a
+LOAD c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libc_nano.a
+LOAD c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libnosys.a
+END GROUP
+                0x00000400                        _stack_size = 0x400
+                0x00002000                        _heap_size = 0x2000
+                0x20005000                        _estack = (ORIGIN (SRAM) + LENGTH (SRAM))
+
+.isr_vector     0x08000000       0xec
+                0x08000000                        . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000       0xec build/startup/vector_table.o
+                0x08000000                g_vector_table
+                0x080000ec                        . = ALIGN (0x4)
+
+.text           0x080000ec     0x2c5c
+                0x080000ec                        . = ALIGN (0x4)
+ *(.text)
+ *(.text*)
+ .text.Reset_Handler
+                0x080000ec       0x44 build/startup/boot.o
+                0x080000ec                Reset_Handler
+ .text.Default_Handler
+                0x08000130        0x2 build/startup/boot.o
+                0x08000130                RTC_Alarm_IRQHandler
+                0x08000130                EXTI2_IRQHandler
+                0x08000130                DebugMon_Handler
+                0x08000130                TIM1_CC_IRQHandler
+                0x08000130                PVD_IRQHandler
+                0x08000130                NMI_Handler
+                0x08000130                EXTI3_IRQHandler
+                0x08000130                EXTI0_IRQHandler
+                0x08000130                I2C2_EV_IRQHandler
+                0x08000130                UsageFault_Handler
+                0x08000130                ADC1_2_IRQHandler
+                0x08000130                SPI1_IRQHandler
+                0x08000130                TAMPER_IRQHandler
+                0x08000130                DMA1_Channel4_IRQHandler
+                0x08000130                USART3_IRQHandler
+                0x08000130                RTC_IRQHandler
+                0x08000130                DMA1_Channel7_IRQHandler
+                0x08000130                CAN1_RX1_IRQHandler
+                0x08000130                TIM4_IRQHandler
+                0x08000130                I2C1_EV_IRQHandler
+                0x08000130                DMA1_Channel6_IRQHandler
+                0x08000130                TIM3_IRQHandler
+                0x08000130                RCC_IRQHandler
+                0x08000130                TIM1_TRG_COM_IRQHandler
+                0x08000130                DMA1_Channel1_IRQHandler
+                0x08000130                Default_Handler
+                0x08000130                EXTI15_10_IRQHandler
+                0x08000130                EXTI9_5_IRQHandler
+                0x08000130                SPI2_IRQHandler
+                0x08000130                MemManage_Handler
+                0x08000130                DMA1_Channel5_IRQHandler
+                0x08000130                EXTI4_IRQHandler
+                0x08000130                USB_LP_CAN1_RX0_IRQHandler
+                0x08000130                USB_HP_CAN1_TX_IRQHandler
+                0x08000130                DMA1_Channel3_IRQHandler
+                0x08000130                TIM1_UP_IRQHandler
+                0x08000130                WWDG_IRQHandler
+                0x08000130                TIM2_IRQHandler
+                0x08000130                TIM1_BRK_IRQHandler
+                0x08000130                EXTI1_IRQHandler
+                0x08000130                USART2_IRQHandler
+                0x08000130                I2C2_ER_IRQHandler
+                0x08000130                DMA1_Channel2_IRQHandler
+                0x08000130                CAN1_SCE_IRQHandler
+                0x08000130                FLASH_IRQHandler
+                0x08000130                BusFault_Handler
+                0x08000130                USART1_IRQHandler
+                0x08000130                I2C1_ER_IRQHandler
+                0x08000130                USBWakeUp_IRQHandler
+ *fill*         0x08000132        0x2 
+ .text.flash_config
+                0x08000134       0x18 build/startup/system_init.o
+ .text.clock_config
+                0x0800014c       0xa8 build/startup/system_init.o
+ .text.peripheral_clock_enable
+                0x080001f4       0x40 build/startup/system_init.o
+ .text.nvic_priority_config
+                0x08000234       0x28 build/startup/system_init.o
+ .text.SystemInit
+                0x0800025c       0x18 build/startup/system_init.o
+                0x0800025c                SystemInit
+ .text.prvInitialiseTaskLists
+                0x08000274       0x74 build/kernel/FreeRTOS-Kernel/tasks.o
+ .text.xTaskCreate
+                0x080002e8      0x1d8 build/kernel/FreeRTOS-Kernel/tasks.o
+                0x080002e8                xTaskCreate
+ .text.vTaskDelay
+                0x080004c0       0xf4 build/kernel/FreeRTOS-Kernel/tasks.o
+                0x080004c0                vTaskDelay
+ .text.vTaskDelayUntil
+                0x080005b4      0x144 build/kernel/FreeRTOS-Kernel/tasks.o
+                0x080005b4                vTaskDelayUntil
+ .text.prvSwitchDelayedLists
+                0x080006f8       0x70 build/kernel/FreeRTOS-Kernel/tasks.o
+ .text.xTaskIncrementTick
+                0x08000768      0x114 build/kernel/FreeRTOS-Kernel/tasks.o
+                0x08000768                xTaskIncrementTick
+ .text.vTaskSwitchContext
+                0x0800087c       0xe8 build/kernel/FreeRTOS-Kernel/tasks.o
+                0x0800087c                vTaskSwitchContext
+ .text.prvIdleTask
+                0x08000964       0x60 build/kernel/FreeRTOS-Kernel/tasks.o
+ .text.vTaskStartScheduler
+                0x080009c4       0x68 build/kernel/FreeRTOS-Kernel/tasks.o
+                0x080009c4                vTaskStartScheduler
+ .text.xTaskGetTickCount
+                0x08000a2c       0x14 build/kernel/FreeRTOS-Kernel/tasks.o
+                0x08000a2c                xTaskGetTickCount
+ .text.pcTaskGetName
+                0x08000a40       0x2c build/kernel/FreeRTOS-Kernel/tasks.o
+                0x08000a40                pcTaskGetName
+ .text.xTaskGetSchedulerState
+                0x08000a6c       0x30 build/kernel/FreeRTOS-Kernel/tasks.o
+                0x08000a6c                xTaskGetSchedulerState
+ .text.uxTaskGetStackHighWaterMark
+                0x08000a9c       0x4c build/kernel/FreeRTOS-Kernel/tasks.o
+                0x08000a9c                uxTaskGetStackHighWaterMark
+ .text.vListInitialise
+                0x08000ae8       0x3e build/kernel/FreeRTOS-Kernel/list.o
+                0x08000ae8                vListInitialise
+ .text.vListInitialiseItem
+                0x08000b26       0x18 build/kernel/FreeRTOS-Kernel/list.o
+                0x08000b26                vListInitialiseItem
+ .text.vListInsertEnd
+                0x08000b3e       0x46 build/kernel/FreeRTOS-Kernel/list.o
+                0x08000b3e                vListInsertEnd
+ .text.vListInsert
+                0x08000b84       0x70 build/kernel/FreeRTOS-Kernel/list.o
+                0x08000b84                vListInsert
+ .text.uxListRemove
+                0x08000bf4       0x52 build/kernel/FreeRTOS-Kernel/list.o
+                0x08000bf4                uxListRemove
+ *fill*         0x08000c46        0x2 
+ .text.prvInsertBlockIntoFreeList
+                0x08000c48       0xb0 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .text.prvHeapInit
+                0x08000cf8       0xb4 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .text.pvPortMalloc
+                0x08000dac      0x12c build/kernel/FreeRTOS-Kernel/heap_4.o
+                0x08000dac                pvPortMalloc
+ .text.vPortFree
+                0x08000ed8       0x8c build/kernel/FreeRTOS-Kernel/heap_4.o
+                0x08000ed8                vPortFree
+ .text.xPortGetFreeHeapSize
+                0x08000f64       0x14 build/kernel/FreeRTOS-Kernel/heap_4.o
+                0x08000f64                xPortGetFreeHeapSize
+ .text.xPortGetMinimumEverFreeHeapSize
+                0x08000f78       0x14 build/kernel/FreeRTOS-Kernel/heap_4.o
+                0x08000f78                xPortGetMinimumEverFreeHeapSize
+ .text.pxPortInitialiseStack
+                0x08000f8c       0xfc build/kernel/portable/GCC/ARM_CM3/port.o
+                0x08000f8c                pxPortInitialiseStack
+ .text.prvTaskExitError
+                0x08001088       0x12 build/kernel/portable/GCC/ARM_CM3/port.o
+ *fill*         0x0800109a        0x2 
+ .text.xPortStartScheduler
+                0x0800109c       0x58 build/kernel/portable/GCC/ARM_CM3/port.o
+                0x0800109c                xPortStartScheduler
+ .text.prvPortStartFirstTask
+                0x080010f4       0x2c build/kernel/portable/GCC/ARM_CM3/port.o
+ .text.vPortEnterCritical
+                0x08001120       0x24 build/kernel/portable/GCC/ARM_CM3/port.o
+                0x08001120                vPortEnterCritical
+ .text.vPortExitCritical
+                0x08001144       0x34 build/kernel/portable/GCC/ARM_CM3/port.o
+                0x08001144                vPortExitCritical
+ .text.ulPortRaiseBASEPRI
+                0x08001178       0x2a build/kernel/portable/GCC/ARM_CM3/port.o
+                0x08001178                ulPortRaiseBASEPRI
+ .text.vPortSetBASEPRI
+                0x080011a2       0x18 build/kernel/portable/GCC/ARM_CM3/port.o
+                0x080011a2                vPortSetBASEPRI
+ *fill*         0x080011ba        0x2 
+ .text.PendSV_Handler
+                0x080011bc       0x4c build/kernel/portable/GCC/ARM_CM3/portASM.o
+                0x080011bc                PendSV_Handler
+ .text.SVC_Handler
+                0x08001208       0x24 build/kernel/portable/GCC/ARM_CM3/portASM.o
+                0x08001208                SVC_Handler
+ .text.SysTick_Handler
+                0x0800122c       0x34 build/drivers/systick.o
+                0x0800122c                SysTick_Handler
+ .text.uart_init
+                0x08001260       0x68 build/drivers/uart.o
+                0x08001260                uart_init
+ .text.uart_putc
+                0x080012c8       0x48 build/drivers/uart.o
+                0x080012c8                uart_putc
+ .text.uart_puts
+                0x08001310       0x2a build/drivers/uart.o
+                0x08001310                uart_puts
+ *fill*         0x0800133a        0x2 
+ .text.uart_put_hex
+                0x0800133c       0x60 build/drivers/uart.o
+                0x0800133c                uart_put_hex
+ .text.uart_put_dec
+                0x0800139c       0x7c build/drivers/uart.o
+                0x0800139c                uart_put_dec
+ .text.uart_printf
+                0x08001418      0x15c build/drivers/uart.o
+                0x08001418                uart_printf
+ .text.uart_log
+                0x08001574       0x28 build/drivers/uart.o
+                0x08001574                uart_log
+ .text.__NOP    0x0800159c        0xe build/drivers/interrupt.o
+ .text.__get_MSP
+                0x080015aa       0x18 build/drivers/interrupt.o
+ .text.__get_PSP
+                0x080015c2       0x18 build/drivers/interrupt.o
+ *fill*         0x080015da        0x2 
+ .text.fault_dump_registers
+                0x080015dc       0xa8 build/drivers/interrupt.o
+ .text.fault_decode_cfsr
+                0x08001684      0x1c4 build/drivers/interrupt.o
+ .text.fault_decode_hfsr
+                0x08001848       0x5c build/drivers/interrupt.o
+ .text.hard_fault_handler_c
+                0x080018a4       0xf0 build/drivers/interrupt.o
+                0x080018a4                hard_fault_handler_c
+ .text.HardFault_Handler
+                0x08001994       0x16 build/drivers/interrupt.o
+                0x08001994                HardFault_Handler
+ *fill*         0x080019aa        0x2 
+ .text.fault_enable_all
+                0x080019ac       0x1c build/drivers/interrupt.o
+                0x080019ac                fault_enable_all
+ .text.__NOP    0x080019c8        0xe build/app/main.o
+ .text.__get_MSP
+                0x080019d6       0x18 build/app/main.o
+ .text.__get_PSP
+                0x080019ee       0x18 build/app/main.o
+ *fill*         0x08001a06        0x2 
+ .text.print_boot_banner
+                0x08001a08       0x94 build/app/main.o
+ .text.print_memory_layout
+                0x08001a9c       0x9c build/app/main.o
+ .text.main     0x08001b38       0x70 build/app/main.o
+                0x08001b38                main
+ .text.vApplicationIdleHook
+                0x08001ba8        0xc build/app/main.o
+                0x08001ba8                vApplicationIdleHook
+ .text.vApplicationStackOverflowHook
+                0x08001bb4       0x44 build/app/main.o
+                0x08001bb4                vApplicationStackOverflowHook
+ .text.vApplicationMallocFailedHook
+                0x08001bf8       0x44 build/app/main.o
+                0x08001bf8                vApplicationMallocFailedHook
+ .text.task_led_func
+                0x08001c3c       0x68 build/app/tasks.o
+ .text.task_led_create
+                0x08001ca4       0x4c build/app/tasks.o
+                0x08001ca4                task_led_create
+ .text.task_counter_func
+                0x08001cf0       0x78 build/app/tasks.o
+ .text.task_counter_create
+                0x08001d68       0x4c build/app/tasks.o
+                0x08001d68                task_counter_create
+ .text.__get_MSP
+                0x08001db4       0x18 build/app/demo_tasks.o
+ .text.__get_PSP
+                0x08001dcc       0x18 build/app/demo_tasks.o
+ .text.task_uart_monitor_func
+                0x08001de4       0xe4 build/app/demo_tasks.o
+ .text.task_uart_monitor_create
+                0x08001ec8       0x4c build/app/demo_tasks.o
+                0x08001ec8                task_uart_monitor_create
+ .text.task_periodic_func
+                0x08001f14       0x98 build/app/demo_tasks.o
+ .text.task_periodic_create
+                0x08001fac       0x4c build/app/demo_tasks.o
+                0x08001fac                task_periodic_create
+ .text.memset   0x08001ff8       0x10 c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+                0x08001ff8                memset
+ *(.glue_7)
+ .glue_7        0x08002008        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x08002008        0x0 linker stubs
+ *(.eh_frame)
+ *(.rodata)
+ .rodata        0x08002008        0x5 build/kernel/FreeRTOS-Kernel/tasks.o
+ *fill*         0x0800200d        0x3 
+ .rodata        0x08002010       0x3b build/drivers/uart.o
+ *fill*         0x0800204b        0x1 
+ .rodata        0x0800204c      0x545 build/drivers/interrupt.o
+ *fill*         0x08002591        0x3 
+ .rodata        0x08002594      0x347 build/app/main.o
+ *fill*         0x080028db        0x1 
+ .rodata        0x080028dc      0x1b0 build/app/tasks.o
+ .rodata        0x08002a8c      0x2a5 build/app/demo_tasks.o
+ *(.rodata*)
+ *fill*         0x08002d31        0x3 
+ .rodata.hex_chars.0
+                0x08002d34       0x11 build/drivers/uart.o
+                0x08002d48                        . = ALIGN (0x4)
+ *fill*         0x08002d45        0x3 
+                0x08002d48                        _etext = .
+
+.vfp11_veneer   0x08002d48        0x0
+ .vfp11_veneer  0x08002d48        0x0 linker stubs
+
+.v4_bx          0x08002d48        0x0
+ .v4_bx         0x08002d48        0x0 linker stubs
+
+.iplt           0x08002d48        0x0
+ .iplt          0x08002d48        0x0 build/startup/boot.o
+
+.rel.dyn        0x08002d48        0x0
+ .rel.iplt      0x08002d48        0x0 build/startup/boot.o
+
+.ARM.extab
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+
+.ARM            0x08002d48        0x0
+                0x08002d48                        __exidx_start = .
+ *(.ARM.exidx*)
+                0x08002d48                        __exidx_end = .
+                0x08002d48                        _sidata = LOADADDR (.data)
+
+.data           0x20000000        0xc load address 0x08002d48
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data)
+ *(.data*)
+ .data.SystemCoreClock
+                0x20000000        0x4 build/startup/system_init.o
+                0x20000000                SystemCoreClock
+ .data.xNextTaskUnblockTime
+                0x20000004        0x4 build/kernel/FreeRTOS-Kernel/tasks.o
+ .data.uxCriticalNesting
+                0x20000008        0x4 build/kernel/portable/GCC/ARM_CM3/port.o
+                0x2000000c                        . = ALIGN (0x4)
+                0x2000000c                        _edata = .
+
+.igot.plt       0x2000000c        0x0 load address 0x08002d54
+ .igot.plt      0x2000000c        0x0 build/startup/boot.o
+
+.bss            0x20000010     0x2138 load address 0x08002d54
+                0x20000010                        . = ALIGN (0x4)
+                0x20000010                        _sbss = .
+                0x20000010                        __bss_start__ = _sbss
+ *(.bss)
+ *(.bss*)
+ .bss.pxReadyTasksLists
+                0x20000010       0xa0 build/kernel/FreeRTOS-Kernel/tasks.o
+ .bss.xDelayedTaskList1
+                0x200000b0       0x14 build/kernel/FreeRTOS-Kernel/tasks.o
+ .bss.xDelayedTaskList2
+                0x200000c4       0x14 build/kernel/FreeRTOS-Kernel/tasks.o
+ .bss.pxDelayedTaskList
+                0x200000d8        0x4 build/kernel/FreeRTOS-Kernel/tasks.o
+ .bss.pxOverflowDelayedTaskList
+                0x200000dc        0x4 build/kernel/FreeRTOS-Kernel/tasks.o
+ .bss.xTasksWaitingTermination
+                0x200000e0       0x14 build/kernel/FreeRTOS-Kernel/tasks.o
+ .bss.uxDeletedTasksWaitingCleanUp
+                0x200000f4        0x4 build/kernel/FreeRTOS-Kernel/tasks.o
+ .bss.xSuspendedTaskList
+                0x200000f8       0x14 build/kernel/FreeRTOS-Kernel/tasks.o
+ .bss.pxCurrentTCB
+                0x2000010c        0x4 build/kernel/FreeRTOS-Kernel/tasks.o
+                0x2000010c                pxCurrentTCB
+ .bss.uxCurrentNumberOfTasks
+                0x20000110        0x4 build/kernel/FreeRTOS-Kernel/tasks.o
+ .bss.xTickCount
+                0x20000114        0x4 build/kernel/FreeRTOS-Kernel/tasks.o
+ .bss.uxTopReadyPriority
+                0x20000118        0x4 build/kernel/FreeRTOS-Kernel/tasks.o
+ .bss.xSchedulerRunning
+                0x2000011c        0x4 build/kernel/FreeRTOS-Kernel/tasks.o
+ .bss.xNumOfOverflows
+                0x20000120        0x4 build/kernel/FreeRTOS-Kernel/tasks.o
+ .bss.xYieldPending
+                0x20000124        0x4 build/kernel/FreeRTOS-Kernel/tasks.o
+ .bss.uxSchedulerSuspended
+                0x20000128        0x4 build/kernel/FreeRTOS-Kernel/tasks.o
+ .bss.xIdleTaskHandle
+                0x2000012c        0x4 build/kernel/FreeRTOS-Kernel/tasks.o
+ .bss.ucHeap    0x20000130     0x2000 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .bss.xStart    0x20002130        0x8 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .bss.pxEnd     0x20002138        0x4 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .bss.xFreeBytesRemaining
+                0x2000213c        0x4 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .bss.xMinimumEverFreeBytesRemaining
+                0x20002140        0x4 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .bss.xBlockAllocatedBit
+                0x20002144        0x4 build/kernel/FreeRTOS-Kernel/heap_4.o
+ *(COMMON)
+                0x20002148                        . = ALIGN (0x4)
+                0x20002148                        _ebss = .
+                0x20002148                        __bss_end__ = _ebss
+
+._heap          0x20002148     0x2000 load address 0x08002d54
+                0x20002148                        . = ALIGN (0x8)
+                0x20002148                        _heap_start = .
+                0x20004148                        . = (. + _heap_size)
+ *fill*         0x20002148     0x2000 
+                0x20004148                        . = ALIGN (0x8)
+                0x20004148                        _heap_end = .
+                0x00000001                        ASSERT (((_heap_end + _stack_size) <= _estack), ERROR: SRAM overflow - heap and stack regions collide)
+                0x20004c00                        _stack_start = (_estack - _stack_size)
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+OUTPUT(build/firmware.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2f
+ .ARM.attributes
+                0x00000000       0x21 build/startup/boot.o
+ .ARM.attributes
+                0x00000021       0x2d build/startup/vector_table.o
+ .ARM.attributes
+                0x0000004e       0x2d build/startup/system_init.o
+ .ARM.attributes
+                0x0000007b       0x2d build/kernel/FreeRTOS-Kernel/tasks.o
+ .ARM.attributes
+                0x000000a8       0x2d build/kernel/FreeRTOS-Kernel/list.o
+ .ARM.attributes
+                0x000000d5       0x2d build/kernel/FreeRTOS-Kernel/heap_4.o
+ .ARM.attributes
+                0x00000102       0x2d build/kernel/portable/GCC/ARM_CM3/port.o
+ .ARM.attributes
+                0x0000012f       0x21 build/kernel/portable/GCC/ARM_CM3/portASM.o
+ .ARM.attributes
+                0x00000150       0x2d build/drivers/systick.o
+ .ARM.attributes
+                0x0000017d       0x2d build/drivers/uart.o
+ .ARM.attributes
+                0x000001aa       0x2d build/drivers/interrupt.o
+ .ARM.attributes
+                0x000001d7       0x2d build/app/main.o
+ .ARM.attributes
+                0x00000204       0x2d build/app/tasks.o
+ .ARM.attributes
+                0x00000231       0x2d build/app/demo_tasks.o
+ .ARM.attributes
+                0x0000025e       0x2d c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+
+.debug_line     0x00000000     0x2fe6
+ .debug_line    0x00000000       0x79 build/startup/boot.o
+ .debug_line    0x00000079      0x177 build/startup/vector_table.o
+ .debug_line    0x000001f0      0x293 build/startup/system_init.o
+ .debug_line    0x00000483      0x9a9 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_line    0x00000e2c      0x2f1 build/kernel/FreeRTOS-Kernel/list.o
+ .debug_line    0x0000111d      0x4b8 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_line    0x000015d5      0x3a7 build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_line    0x0000197c       0x7f build/kernel/portable/GCC/ARM_CM3/portASM.o
+ .debug_line    0x000019fb      0x295 build/drivers/systick.o
+ .debug_line    0x00001c90      0x4e1 build/drivers/uart.o
+ .debug_line    0x00002171      0x509 build/drivers/interrupt.o
+ .debug_line    0x0000267a      0x358 build/app/main.o
+ .debug_line    0x000029d2      0x2ac build/app/tasks.o
+ .debug_line    0x00002c7e      0x368 build/app/demo_tasks.o
+
+.debug_line_str
+                0x00000000       0x6f
+ .debug_line_str
+                0x00000000       0x49 build/startup/boot.o
+ .debug_line_str
+                0x00000049       0x26 build/kernel/portable/GCC/ARM_CM3/portASM.o
+                                 0x60 (size before relaxing)
+
+.debug_info     0x00000000     0x2e96
+ .debug_info    0x00000000      0x2e3 build/startup/boot.o
+ .debug_info    0x000002e3       0xf6 build/startup/vector_table.o
+ .debug_info    0x000003d9      0x2c7 build/startup/system_init.o
+ .debug_info    0x000006a0      0xaca build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_info    0x0000116a      0x2b4 build/kernel/FreeRTOS-Kernel/list.o
+ .debug_info    0x0000141e      0x2f0 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_info    0x0000170e      0x24e build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_info    0x0000195c       0x3b build/kernel/portable/GCC/ARM_CM3/portASM.o
+ .debug_info    0x00001997      0x28e build/drivers/systick.o
+ .debug_info    0x00001c25      0x47f build/drivers/uart.o
+ .debug_info    0x000020a4      0x4fb build/drivers/interrupt.o
+ .debug_info    0x0000259f      0x2bd build/app/main.o
+ .debug_info    0x0000285c      0x2c4 build/app/tasks.o
+ .debug_info    0x00002b20      0x376 build/app/demo_tasks.o
+
+.debug_abbrev   0x00000000     0x11fe
+ .debug_abbrev  0x00000000       0x26 build/startup/boot.o
+ .debug_abbrev  0x00000026       0xa7 build/startup/vector_table.o
+ .debug_abbrev  0x000000cd       0xd0 build/startup/system_init.o
+ .debug_abbrev  0x0000019d      0x276 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_abbrev  0x00000413       0xf6 build/kernel/FreeRTOS-Kernel/list.o
+ .debug_abbrev  0x00000509      0x1b5 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_abbrev  0x000006be      0x165 build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_abbrev  0x00000823       0x26 build/kernel/portable/GCC/ARM_CM3/portASM.o
+ .debug_abbrev  0x00000849      0x130 build/drivers/systick.o
+ .debug_abbrev  0x00000979      0x20d build/drivers/uart.o
+ .debug_abbrev  0x00000b86      0x248 build/drivers/interrupt.o
+ .debug_abbrev  0x00000dce      0x18f build/app/main.o
+ .debug_abbrev  0x00000f5d      0x137 build/app/tasks.o
+ .debug_abbrev  0x00001094      0x16a build/app/demo_tasks.o
+
+.debug_aranges  0x00000000      0x468
+ .debug_aranges
+                0x00000000       0x28 build/startup/boot.o
+ .debug_aranges
+                0x00000028       0x20 build/startup/vector_table.o
+ .debug_aranges
+                0x00000048       0x40 build/startup/system_init.o
+ .debug_aranges
+                0x00000088       0xb8 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_aranges
+                0x00000140       0x40 build/kernel/FreeRTOS-Kernel/list.o
+ .debug_aranges
+                0x00000180       0x50 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_aranges
+                0x000001d0       0x68 build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_aranges
+                0x00000238       0x28 build/kernel/portable/GCC/ARM_CM3/portASM.o
+ .debug_aranges
+                0x00000260       0x38 build/drivers/systick.o
+ .debug_aranges
+                0x00000298       0x60 build/drivers/uart.o
+ .debug_aranges
+                0x000002f8       0x88 build/drivers/interrupt.o
+ .debug_aranges
+                0x00000380       0x68 build/app/main.o
+ .debug_aranges
+                0x000003e8       0x38 build/app/tasks.o
+ .debug_aranges
+                0x00000420       0x48 build/app/demo_tasks.o
+
+.debug_str      0x00000000     0xa0cb
+ .debug_str     0x00000000      0x423 build/startup/boot.o
+                                0x44e (size before relaxing)
+ .debug_str     0x00000423     0x3a9e build/startup/vector_table.o
+                               0x3ca2 (size before relaxing)
+ .debug_str     0x00003ec1      0xc64 build/startup/system_init.o
+                               0x488a (size before relaxing)
+ .debug_str     0x00004b25     0x49ee build/kernel/FreeRTOS-Kernel/tasks.o
+                               0x86ca (size before relaxing)
+ .debug_str     0x00009513       0x66 build/kernel/FreeRTOS-Kernel/list.o
+                               0x51df (size before relaxing)
+ .debug_str     0x00009579      0x1d9 build/kernel/FreeRTOS-Kernel/heap_4.o
+                               0x7ebd (size before relaxing)
+ .debug_str     0x00009752      0x328 build/kernel/portable/GCC/ARM_CM3/port.o
+                               0x60d2 (size before relaxing)
+ .debug_str     0x00009a7a       0x26 build/kernel/portable/GCC/ARM_CM3/portASM.o
+                                 0x89 (size before relaxing)
+ .debug_str     0x00009aa0       0x95 build/drivers/systick.o
+                               0x5e4c (size before relaxing)
+ .debug_str     0x00009b35      0x20a build/drivers/uart.o
+                               0x8a7e (size before relaxing)
+ .debug_str     0x00009d3f      0x202 build/drivers/interrupt.o
+                               0x5fb9 (size before relaxing)
+ .debug_str     0x00009f41       0xc6 build/app/main.o
+                               0x5eee (size before relaxing)
+ .debug_str     0x0000a007       0x4c build/app/tasks.o
+                               0x5308 (size before relaxing)
+ .debug_str     0x0000a053       0x78 build/app/demo_tasks.o
+                               0x5ef2 (size before relaxing)
+
+.debug_rnglists
+                0x00000000      0x31f
+ .debug_rnglists
+                0x00000000       0x19 build/startup/boot.o
+ .debug_rnglists
+                0x00000019       0x13 build/startup/vector_table.o
+ .debug_rnglists
+                0x0000002c       0x2c build/startup/system_init.o
+ .debug_rnglists
+                0x00000058       0x8e build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_rnglists
+                0x000000e6       0x2b build/kernel/FreeRTOS-Kernel/list.o
+ .debug_rnglists
+                0x00000111       0x3b build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_rnglists
+                0x0000014c       0x4a build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_rnglists
+                0x00000196       0x19 build/kernel/portable/GCC/ARM_CM3/portASM.o
+ .debug_rnglists
+                0x000001af       0x25 build/drivers/systick.o
+ .debug_rnglists
+                0x000001d4       0x44 build/drivers/uart.o
+ .debug_rnglists
+                0x00000218       0x64 build/drivers/interrupt.o
+ .debug_rnglists
+                0x0000027c       0x4b build/app/main.o
+ .debug_rnglists
+                0x000002c7       0x25 build/app/tasks.o
+ .debug_rnglists
+                0x000002ec       0x33 build/app/demo_tasks.o
+
+.debug_macro    0x00000000     0x2b56
+ .debug_macro   0x00000000       0x63 build/startup/vector_table.o
+ .debug_macro   0x00000063      0xa9c build/startup/vector_table.o
+ .debug_macro   0x00000aff       0x22 build/startup/vector_table.o
+ .debug_macro   0x00000b21       0x56 build/startup/vector_table.o
+ .debug_macro   0x00000b77       0x51 build/startup/vector_table.o
+ .debug_macro   0x00000bc8      0x103 build/startup/vector_table.o
+ .debug_macro   0x00000ccb       0x6a build/startup/vector_table.o
+ .debug_macro   0x00000d35      0x1df build/startup/vector_table.o
+ .debug_macro   0x00000f14       0x72 build/startup/system_init.o
+ .debug_macro   0x00000f86      0x283 build/startup/system_init.o
+ .debug_macro   0x00001209      0x16f build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00001378       0x75 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x000013ed       0x24 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00001411       0x5c build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x0000146d       0x3c build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x000014a9       0x34 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x000014dd      0x189 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00001666       0x16 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x0000167c       0x43 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x000016bf       0x57 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00001716       0x34 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x0000174a       0x10 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x0000175a       0x58 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x000017b2      0x1de build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00001990      0x369 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00001cf9       0x10 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00001d09       0x35 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00001d3e      0x144 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00001e82       0xac build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00001f2e       0x46 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00001f74       0x4b build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00001fbf       0x33 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_macro   0x00001ff2       0xa0 build/kernel/FreeRTOS-Kernel/list.o
+ .debug_macro   0x00002092      0x153 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_macro   0x000021e5      0x104 build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_macro   0x000022e9      0x289 build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_macro   0x00002572       0xc6 build/drivers/systick.o
+ .debug_macro   0x00002638      0x181 build/drivers/uart.o
+ .debug_macro   0x000027b9       0x58 build/drivers/uart.o
+ .debug_macro   0x00002811       0xfc build/drivers/interrupt.o
+ .debug_macro   0x0000290d       0xc6 build/app/main.o
+ .debug_macro   0x000029d3       0xbd build/app/tasks.o
+ .debug_macro   0x00002a90       0xc6 build/app/demo_tasks.o
+
+.debug_frame    0x00000000      0xdd8
+ .debug_frame   0x00000000       0x28 build/startup/vector_table.o
+ .debug_frame   0x00000028       0xac build/startup/system_init.o
+ .debug_frame   0x000000d4      0x2d4 build/kernel/FreeRTOS-Kernel/tasks.o
+ .debug_frame   0x000003a8       0xd8 build/kernel/FreeRTOS-Kernel/list.o
+ .debug_frame   0x00000480      0x108 build/kernel/FreeRTOS-Kernel/heap_4.o
+ .debug_frame   0x00000588      0x158 build/kernel/portable/GCC/ARM_CM3/port.o
+ .debug_frame   0x000006e0       0x94 build/drivers/systick.o
+ .debug_frame   0x00000774      0x174 build/drivers/uart.o
+ .debug_frame   0x000008e8      0x204 build/drivers/interrupt.o
+ .debug_frame   0x00000aec      0x14c build/app/main.o
+ .debug_frame   0x00000c38       0x98 build/app/tasks.o
+ .debug_frame   0x00000cd0       0xe8 build/app/demo_tasks.o
+ .debug_frame   0x00000db8       0x20 c:/sysgcc/arm-eabi/bin/../lib/gcc/arm-none-eabi/12.3.1/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
